@@ -5562,9 +5562,9 @@
       "accType": "DEMO",
       "leverage": 500,
       "balance": 120858.16,
-      "equity": 122150.06,
-      "margin": 220.88,
-      "freeMargin": 121929.18,
+      "equity": 122213.76,
+      "margin": 73.69,
+      "freeMargin": 122140.07,
       "bot_version": "5.40",
       "build": "6380",
       "eventTag": "User status report ",
@@ -6632,10 +6632,14 @@
         {
           "value": 1366.7,
           "timestamp": "2026-12-16 06:59:20"
+        },
+        {
+          "value": 1496.5,
+          "timestamp": "2026-12-16 07:30:20"
         }
       ],
       "created_at": "2026-11-22 08:16:04",
-      "last_updated": "2026-12-16 06:59:20"
+      "last_updated": "2026-12-16 07:30:20"
     },
     "474798211": {
       "accName": "Standard",
