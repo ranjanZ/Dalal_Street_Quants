@@ -5561,12 +5561,12 @@
       "currency": "USD",
       "accType": "DEMO",
       "leverage": 500,
-      "balance": 120858.16,
-      "equity": 129880.16,
-      "margin": 72.44,
-      "freeMargin": 129807.72,
+      "balance": 130179.96,
+      "equity": 129805.87,
+      "margin": 72.58,
+      "freeMargin": 129733.29,
       "bot_version": "5.40",
-      "build": "6380",
+      "build": "6410",
       "eventTag": "User status report ",
       "profit_list": [
         {
@@ -6696,10 +6696,14 @@
         {
           "value": 9366.8,
           "timestamp": "2026-12-16 16:59:38"
+        },
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-17 07:18:02"
         }
       ],
       "created_at": "2026-11-22 08:16:04",
-      "last_updated": "2026-12-16 16:59:38"
+      "last_updated": "2026-12-17 07:18:02"
     },
     "474798211": {
       "accName": "Standard",
