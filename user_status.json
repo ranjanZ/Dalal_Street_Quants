@@ -7140,6 +7140,29 @@
       ],
       "created_at": "2026-12-01 06:33:20",
       "last_updated": "2026-12-01 06:33:20"
+    },
+    "346706839": {
+      "accName": "Demo Account",
+      "company": "XM Global Limited",
+      "server": "XMGlobal-MT5 10",
+      "currency": "USD",
+      "accType": "DEMO",
+      "leverage": 1000,
+      "balance": 9939.0,
+      "equity": 9939.0,
+      "margin": 0.0,
+      "freeMargin": 9939.0,
+      "bot_version": "5.40",
+      "build": "6416",
+      "eventTag": "User status report ",
+      "profit_list": [
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-22 19:49:24"
+        }
+      ],
+      "created_at": "2026-12-22 19:49:24",
+      "last_updated": "2026-12-22 19:49:24"
     }
   }
 }
