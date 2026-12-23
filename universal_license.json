@@ -426,7 +426,7 @@
       "Name": "",
       "Broker": "",
       "Type": "REAL",
-      "verified": false,
+      "verified": true,
       "Licence_created_on": "2026-12-23 10:56:49",
       "Valid upto": "2027-01-22 10:56:49"
     }
