@@ -7173,16 +7173,16 @@
       "last_updated": "2026-12-22 19:57:30"
     },
     "342665975": {
-      "accName": "",
-      "company": "",
+      "accName": "SAINUL HABID KONDARATH ABUBAKKAR",
+      "company": "XM Global Limited",
       "server": "XMGlobal-MT5 10",
-      "currency": "",
+      "currency": "USD",
       "accType": "REAL",
-      "leverage": 0,
-      "balance": 9939.0,
-      "equity": 9939.0,
+      "leverage": 1000,
+      "balance": 0.0,
+      "equity": 0.0,
       "margin": 0.0,
-      "freeMargin": 9939.0,
+      "freeMargin": 0.0,
       "bot_version": "5.40",
       "build": "6416",
       "eventTag": "User status report ",
@@ -7190,10 +7190,14 @@
         {
           "value": 0.0,
           "timestamp": "2026-12-23 10:56:45"
+        },
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-23 10:57:10"
         }
       ],
       "created_at": "2026-12-23 10:56:45",
-      "last_updated": "2026-12-23 10:56:45"
+      "last_updated": "2026-12-23 10:57:10"
     }
   }
 }
