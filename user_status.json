@@ -7152,7 +7152,7 @@
       "equity": 9968.58,
       "margin": 0.0,
       "freeMargin": 9968.58,
-      "bot_version": "2.0",
+      "bot_version": "5.40",
       "build": "6416",
       "eventTag": "User status report ",
       "profit_list": [
@@ -7375,10 +7375,14 @@
         {
           "value": 0.0,
           "timestamp": "2026-12-23 15:47:47"
+        },
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-23 15:50:12"
         }
       ],
       "created_at": "2026-12-22 19:49:24",
-      "last_updated": "2026-12-23 15:47:47"
+      "last_updated": "2026-12-23 15:50:12"
     },
     "342665975": {
       "accName": "SAINUL HABID KONDARATH ABUBAKKAR",
