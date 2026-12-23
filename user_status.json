@@ -7525,6 +7525,29 @@
       ],
       "created_at": "2026-12-23 18:19:51",
       "last_updated": "2026-12-23 18:20:51"
+    },
+    "83404174": {
+      "accName": "",
+      "company": "",
+      "server": "XMGlobal-MT5 4",
+      "currency": "",
+      "accType": "REAL",
+      "leverage": 0,
+      "balance": 0.0,
+      "equity": 0.0,
+      "margin": 0.0,
+      "freeMargin": 0.0,
+      "bot_version": "5.40",
+      "build": "6410",
+      "eventTag": "User status report ",
+      "profit_list": [
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-23 18:55:42"
+        }
+      ],
+      "created_at": "2026-12-23 18:55:42",
+      "last_updated": "2026-12-23 18:55:42"
     }
   }
 }
