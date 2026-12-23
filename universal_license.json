@@ -416,7 +416,7 @@
       "Name": "Demo Account",
       "Broker": "XM Global Limited",
       "Type": "DEMO",
-      "verified": false,
+      "verified": true,
       "Licence_created_on": "2026-12-22 19:49:28",
       "Valid upto": "2027-01-21 19:49:28"
     },
