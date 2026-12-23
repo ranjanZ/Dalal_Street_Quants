@@ -7148,10 +7148,10 @@
       "currency": "USD",
       "accType": "DEMO",
       "leverage": 1000,
-      "balance": 9967.95,
-      "equity": 110.62,
-      "margin": 21.63,
-      "freeMargin": 88.99,
+      "balance": 137.69,
+      "equity": 124.12,
+      "margin": 25.25,
+      "freeMargin": 98.87,
       "bot_version": "5.40",
       "build": "6416",
       "eventTag": "User status report ",
@@ -7415,10 +7415,14 @@
         {
           "value": 28.1,
           "timestamp": "2026-12-23 18:10:21"
+        },
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-23 18:22:35"
         }
       ],
       "created_at": "2026-12-22 19:49:24",
-      "last_updated": "2026-12-23 18:10:21"
+      "last_updated": "2026-12-23 18:22:35"
     },
     "342665975": {
       "accName": "SAINUL HABID KONDARATH ABUBAKKAR",
