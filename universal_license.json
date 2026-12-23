@@ -419,6 +419,16 @@
       "verified": false,
       "Licence_created_on": "2026-12-22 19:49:28",
       "Valid upto": "2027-01-21 19:49:28"
+    },
+    {
+      "Bot Version": "5.40",
+      "Login": "342665975",
+      "Name": "",
+      "Broker": "",
+      "Type": "REAL",
+      "verified": false,
+      "Licence_created_on": "2026-12-23 10:56:49",
+      "Valid upto": "2027-01-22 10:56:49"
     }
   ]
 }
