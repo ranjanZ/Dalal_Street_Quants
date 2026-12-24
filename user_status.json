@@ -7148,7 +7148,7 @@
       "currency": "USD",
       "accType": "DEMO",
       "leverage": 1000,
-      "balance": 0.0,
+      "balance": 201.44,
       "equity": 201.44,
       "margin": 0.0,
       "freeMargin": 201.44,
@@ -7759,10 +7759,14 @@
         {
           "value": 0.0,
           "timestamp": "2026-12-24 15:13:23"
+        },
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-24 15:13:28"
         }
       ],
       "created_at": "2026-12-22 19:49:24",
-      "last_updated": "2026-12-24 15:13:23"
+      "last_updated": "2026-12-24 15:13:28"
     },
     "342665975": {
       "accName": "SAINUL HABID KONDARATH ABUBAKKAR",
