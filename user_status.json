@@ -7913,6 +7913,29 @@
       ],
       "created_at": "2026-12-24 08:22:20",
       "last_updated": "2026-12-24 09:53:04"
+    },
+    "458148290": {
+      "accName": "shahala",
+      "company": "Exness Technologies Ltd",
+      "server": "Exness-MT5Real50",
+      "currency": "USC",
+      "accType": "REAL",
+      "leverage": 2000000000,
+      "balance": 10002.5,
+      "equity": 10002.5,
+      "margin": 0.0,
+      "freeMargin": 10002.5,
+      "bot_version": "5.40",
+      "build": "6416",
+      "eventTag": "User status report ",
+      "profit_list": [
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-24 10:07:17"
+        }
+      ],
+      "created_at": "2026-12-24 10:07:17",
+      "last_updated": "2026-12-24 10:07:17"
     }
   }
 }
