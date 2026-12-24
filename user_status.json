@@ -7148,7 +7148,7 @@
       "currency": "USD",
       "accType": "DEMO",
       "leverage": 1000,
-      "balance": 10000.0,
+      "balance": 10034.78,
       "equity": 10025.99,
       "margin": 20.12,
       "freeMargin": 10005.87,
@@ -7885,7 +7885,7 @@
           "timestamp": "2026-12-24 19:51:50"
         },
         {
-          "value": 40.13,
+          "value": 0.59,
           "timestamp": "2026-12-24 19:52:22"
         }
       ],
