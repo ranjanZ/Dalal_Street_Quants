@@ -7875,9 +7875,9 @@
       "accType": "DEMO",
       "leverage": 1000,
       "balance": 30506.81,
-      "equity": 30529.13,
+      "equity": 30529.95,
       "margin": 3.64,
-      "freeMargin": 30525.49,
+      "freeMargin": 30526.31,
       "bot_version": "5.40",
       "build": "6410",
       "eventTag": "User status report ",
@@ -7945,10 +7945,14 @@
         {
           "value": 22.57,
           "timestamp": "2026-12-24 11:26:04"
+        },
+        {
+          "value": 23.8,
+          "timestamp": "2026-12-24 11:57:04"
         }
       ],
       "created_at": "2026-12-24 08:22:20",
-      "last_updated": "2026-12-24 11:26:04"
+      "last_updated": "2026-12-24 11:57:04"
     },
     "458148290": {
       "accName": "shahala",
