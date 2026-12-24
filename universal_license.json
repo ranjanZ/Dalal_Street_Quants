@@ -479,6 +479,16 @@
       "verified": true,
       "Licence_created_on": "2026-12-24 08:22:23",
       "Valid upto": "2027-01-23 08:22:23"
+    },
+    {
+      "Bot Version": "5.40",
+      "Login": "458148290",
+      "Name": "shahala",
+      "Broker": "Exness Technologies Ltd",
+      "Type": "REAL",
+      "verified": false,
+      "Licence_created_on": "2026-12-24 10:07:20",
+      "Valid upto": "2027-01-23 10:07:20"
     }
   ]
 }
