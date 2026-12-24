@@ -7838,10 +7838,14 @@
         {
           "value": 0.0,
           "timestamp": "2026-12-24 15:12:34"
+        },
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-24 15:12:39"
         }
       ],
       "created_at": "2026-12-23 10:56:45",
-      "last_updated": "2026-12-24 15:12:34"
+      "last_updated": "2026-12-24 15:12:39"
     },
     "400887968": {
       "accName": "SAINUL HABID KONDARATH ABUBAKKAR",
