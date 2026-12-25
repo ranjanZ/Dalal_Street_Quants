@@ -8414,27 +8414,31 @@
       "last_updated": "2026-12-24 14:11:45"
     },
     "473116212": {
-      "accName": "mt5",
-      "company": "Exness Technologies Ltd",
+      "accName": "",
+      "company": "",
       "server": "Exness-MT5Trial16",
-      "currency": "USD",
-      "accType": "DEMO",
-      "leverage": 2000,
-      "balance": 500.0,
-      "equity": 500.0,
+      "currency": "",
+      "accType": "REAL",
+      "leverage": 0,
+      "balance": 0.0,
+      "equity": 0.0,
       "margin": 0.0,
-      "freeMargin": 500.0,
-      "bot_version": "2.0",
-      "build": "6416",
+      "freeMargin": 0.0,
+      "bot_version": "5.40",
+      "build": "6410",
       "eventTag": "User status report ",
       "profit_list": [
         {
           "value": 0.0,
           "timestamp": "2026-12-24 19:44:20"
+        },
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-25 05:10:57"
         }
       ],
       "created_at": "2026-12-24 19:44:20",
-      "last_updated": "2026-12-24 19:44:20"
+      "last_updated": "2026-12-25 05:10:57"
     }
   }
 }
