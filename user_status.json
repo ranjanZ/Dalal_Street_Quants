@@ -5561,7 +5561,7 @@
       "currency": "USD",
       "accType": "DEMO",
       "leverage": 500,
-      "balance": 134392.17,
+      "balance": 136141.37,
       "equity": 136141.37,
       "margin": 0.0,
       "freeMargin": 136141.37,
@@ -6760,10 +6760,14 @@
         {
           "value": 1749.2,
           "timestamp": "2026-12-17 17:44:19"
+        },
+        {
+          "value": 0.0,
+          "timestamp": "2026-12-26 19:15:55"
         }
       ],
       "created_at": "2026-11-22 08:16:04",
-      "last_updated": "2026-12-17 17:44:19"
+      "last_updated": "2026-12-26 19:15:55"
     },
     "474798211": {
       "accName": "Standard",
