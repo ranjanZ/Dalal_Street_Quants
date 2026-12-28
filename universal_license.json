@@ -496,7 +496,7 @@
       "Name": "mt5",
       "Broker": "Exness Technologies Ltd",
       "Type": "DEMO",
-      "verified": false,
+      "verified": true,
       "Licence_created_on": "2026-12-24 19:44:23",
       "Valid upto": "2027-01-23 19:44:23"
     }
