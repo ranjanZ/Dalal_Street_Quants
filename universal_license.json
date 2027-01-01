@@ -509,6 +509,16 @@
       "verified": true,
       "Licence_created_on": "2026-12-30 15:58:31",
       "Valid upto": "2027-01-29 15:58:31"
+    },
+    {
+      "Bot Version": "5.40",
+      "Login": "32059774",
+      "Name": "IBUKUNOLUWA OLADAPO OMOLE",
+      "Broker": "Deriv.com Limited",
+      "Type": "DEMO",
+      "verified": false,
+      "Licence_created_on": "2027-01-01 11:33:38",
+      "Valid upto": "2027-01-31 11:33:38"
     }
   ]
 }
