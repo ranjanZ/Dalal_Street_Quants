@@ -9263,10 +9263,10 @@
       "currency": "USD",
       "accType": "DEMO",
       "leverage": 1000,
-      "balance": 1061.72,
-      "equity": 1061.72,
+      "balance": 1058.62,
+      "equity": 1058.62,
       "margin": 0.0,
-      "freeMargin": 1061.72,
+      "freeMargin": 1058.62,
       "bot_version": "2.0",
       "build": "6416",
       "eventTag": "User status report ",
@@ -9298,10 +9298,14 @@
         {
           "value": 0.0,
           "timestamp": "2027-01-01 16:08:55"
+        },
+        {
+          "value": 0.0,
+          "timestamp": "2027-01-01 16:26:53"
         }
       ],
       "created_at": "2026-12-30 15:58:28",
-      "last_updated": "2027-01-01 16:08:55"
+      "last_updated": "2027-01-01 16:26:53"
     },
     "32059774": {
       "accName": "IBUKUNOLUWA OLADAPO OMOLE",
