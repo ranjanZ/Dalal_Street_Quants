@@ -9314,10 +9314,14 @@
         {
           "value": 0.0,
           "timestamp": "2027-01-02 06:34:33"
+        },
+        {
+          "value": 0.0,
+          "timestamp": "2027-01-02 06:36:11"
         }
       ],
       "created_at": "2026-12-30 15:58:28",
-      "last_updated": "2027-01-02 06:34:33"
+      "last_updated": "2027-01-02 06:36:11"
     },
     "32059774": {
       "accName": "IBUKUNOLUWA OLADAPO OMOLE",
